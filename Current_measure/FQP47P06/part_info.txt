@@ -1,0 +1,9 @@
+Manufacturer=onsemi
+PartNumber=FQP47P06
+PartCategory=MOSFET (P-Channel)
+PackageCategory=Transistor Outline, Vertical
+PinCount=3
+Version=2.1
+Released=2019-01-03 13:44:56
+Downloaded=2024-12-11 20:50:55
+3D=Y

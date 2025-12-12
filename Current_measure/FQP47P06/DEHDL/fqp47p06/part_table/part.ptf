@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'FQP47P06'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "onsemi", "FQP47P06" (!) = "", "TO254P483X1016X2261-3P", "Transistor Outline, Vertical", "512-FQP47P06", "https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FQP47P06?qs=ZS9em9a1DI4QoVAAU1ygLw%3D%3D", "Trans MOSFET P-CH 60V 47A 3-Pin TO-220", "https://www.onsemi.com/pub/Collateral/FQP47P06-D.pdf", "4.83 mm"
+END_PART
+
+END.

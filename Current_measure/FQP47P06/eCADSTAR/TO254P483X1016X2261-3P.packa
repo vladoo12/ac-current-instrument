@@ -1,0 +1,13 @@
+(unit MM)
+
+(package "FQP47P06"
+    (type UNDEF)
+    (uver 2)
+    (cuser "SamacSys")
+    (uuser "SamacSys")
+    (utime 2019-04-15-05:48:35)
+    (mountForm default
+        (footprintRef "TO254P483X1016X2261-3P")
+        (spec "System")
+    )
+)

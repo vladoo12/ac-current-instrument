@@ -1,0 +1,16 @@
+.FQP47P06 :1 ;Trans MOSFET P-CH 60V 47A 3-Pin TO-220
+TO254P483X1016X2261-3P
+*STM Q
+*NGS
+*PLB 1="G" 2="D" 3="S"
+*MXP 3
+*DFN FQP47P06
+~!Mouser Part Number (512-FQP47P06)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/onsemi-Fairchild/FQP47P06?qs=ZS9em9a1DI4QoVAAU1ygLw%3D%3D)
+~!Manufacturer_Name (onsemi)
+~!Manufacturer_Part_Number (FQP47P06)
+~!Link Datasheet (https://www.onsemi.com/pub/Collateral/FQP47P06-D.pdf)
+~!Height (4.83mm)
+~!3D_Model (FQP47P06)
+FQP47P06
+1.1!U 2.1!U 3.1!U 
